@@ -1,0 +1,11 @@
+/app/conn.php
+/app/db.php
+/assets/img/team/
+/assets/img/bg/
+/assets/fonts/
+
+*.log
+*.tmp
+desktop.ini
+
+/cache/

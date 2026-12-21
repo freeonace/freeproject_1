@@ -1,0 +1,10 @@
+html {
+	scroll-behavior: smooth;
+}
+
+::selection {
+	background: light-dark(
+		color-mix(in oklch, darkblue 35%, transparent),
+		color-mix(in oklch, lightblue 20%, transparent)
+	);
+}

@@ -1,0 +1,134 @@
+:root, :host {
+}
+
+body.landing-page {
+	background-image: linear-gradient(180deg, color-mix(in srgb, var(--body-bg) 50%, transparent), var(--body-bg) 100%), radial-gradient(ellipse at top left, 
+		color-mix(in srgb, var(--primary, var(--surface-bg)) 15%, transparent), transparent 50%), radial-gradient(ellipse at top right, 
+		color-mix(in srgb, var(--gray-800) 50%, transparent), transparent 50%), radial-gradient(ellipse at center right, 
+		color-mix(in srgb, var(--primary, var(--surface-bg)) 15%, transparent), transparent 50%), radial-gradient(ellipse at center left, 
+		color-mix(in srgb, var(--gray-600) 50%, transparent), transparent 50%);
+	min-height: 100vh;
+	min-width: 100%;
+}
+
+.landing-page main {
+	--container-inline: 1rem;
+	container-type: inline-size;
+	width: 100%;
+	padding-inline: calc(var(--container-inline) * 1.25);
+	margin-inline: auto;
+
+	@media ( width >= 1024px ) {
+		max-width: var(--lg-container);
+	}
+
+	@media ( width >= 1250px ) {
+		max-width: var(--xl-container);
+	}
+
+	@media ( width >= 1440px ) {
+		max-width: var(--xxl-container);
+	}
+}
+
+.landing-page {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+}
+
+.landing-card {
+	--landing-card-radius: .5rem;
+	--landing-card-bg: light-dark(
+		color-mix(in oklch, var(--body-bg) 65%, white),
+		color-mix(in oklch, var(--body-bg) 90%, darkgray)
+	);
+
+	--landing-card-border: light-dark(
+		color-mix(in oklch, var(--body-bg) 80%, gray),
+		color-mix(in oklch, var(--body-bg) 70%, gray)
+	);
+
+	--landing-card-shadow: light-dark(
+		color-mix(in srgb, var(--body-bg) 60%, darkgray),
+		color-mix(in srgb, var(--body-bg) 85%, lightgray)
+	);
+
+	--landing-card-outline: light-dark(
+		color-mix(in oklch, var(--primary) 60%, white),
+		color-mix(in oklch, var(--primary) 75%, black)
+	);
+
+	--landing-primary-fg: light-dark(
+		color-mix(in oklch, var(--primary) 90%, white),
+		color-mix(in oklch, var(--primary) 90%, black)
+	);
+
+	--landing-secondary-fg: light-dark(
+		color-mix(in oklch, var(--body-bg) 30%, gray),
+		color-mix(in oklch, var(--body-bg) 40%, lightgray)
+	);
+
+
+	h1 {
+		--brand-size: clamp(1.5rem, 1rem + 3.5vw, 4rem);
+		font-size: var(--brand-size);
+	}
+
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	position: relative;
+	min-width: 0;
+	word-wrap: break-word;
+	align-items: stretch;
+	flex: auto;
+	padding: var(--space-3);
+	border: solid var(--border-width) var(--landing-card-border, var(--border-color));
+	border-radius: var(--landing-card-radius, var(--card-radius));
+	box-shadow: 0 4px 12px -3px var(--landing-card-shadow, var(--shadow));
+	background-color: var(--landing-card-bg, var(--card-bg));
+	transition: border-color var(--duration-150) ease-in-out, transform var(--duration-150) ease-in-out;
+	outline: none;
+
+	&:hover, &:focus {
+		border-color: var(--landing-card-outline, var(--primary));
+	}
+
+	&.transform:hover {
+		transform: translateY(-3.5px);
+	}
+
+	.border-block { border-color: var(--landing-card-border); }
+
+	.primary-fg {
+		color: var(--landing-primary-fg, var(--primary-fg));
+	}
+
+	.secondary-fg {
+		color: var(--landing-secondary-fg, var(--secondary-fg));
+	}
+
+	.theme-button-landing {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: var(--space-2);
+		aspect-ratio: 1;
+		border-radius: var(--radius-round);
+		outline: none;
+		border: solid var(--border-width) var(--landing-card-border, var(--border-color));
+		background-color: transparent;
+		transition: border-color var(--duration-150) ease-in-out, color var(--duration-150) ease-in-out;
+
+		span {
+			font-size: clamp(1.25rem, 1rem + 1vw, 2rem);
+		}
+
+		&:hover, &:focus-visible, &[aria-expanded="true"] {
+			border-color: var(--landing-card-outline, var(--primary));
+			color: var(--primary);
+		}
+	}
+}

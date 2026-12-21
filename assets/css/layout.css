@@ -1,0 +1,181 @@
+:is(.container, .fl-container, .sm-container, .md-container, .lg-container, .xl-container, .xxl-container) {
+	--container-inline: var(--space-1);
+	container-type: inline-size;
+	width: 100%;
+	max-width: 100%;
+	padding-inline: calc(var(--container-inline) * 1.25);
+	margin-inline: auto;
+}
+
+:is(.row, [class*="row-"]) {
+	--columns: 12;
+	--space-y: var(--space-0);
+	--space-x: var(--space-2);
+	display: grid;
+	grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+	gap: var(--space-y) var(--space-x);
+}
+
+:is(.row-1, .row-2, .row-3, .row-4, .row-5, .row-6) > .col {
+	grid-column: span 1;
+}
+
+.col,
+[class*="col-"] {
+	grid-column: span 12;
+}
+
+.row-1 { --columns: 1; }
+.row-2 { --columns: 2; }
+.row-3 { --columns: 3; }
+.row-4 { --columns: 4; }
+.row-5 { --columns: 5; }
+.row-6 { --columns: 6; }
+
+.col-1  { grid-column: span 1; }
+.col-2  { grid-column: span 2; }
+.col-3  { grid-column: span 3; }
+.col-4  { grid-column: span 4; }
+.col-5  { grid-column: span 5; }
+.col-6  { grid-column: span 6; }
+.col-7  { grid-column: span 7; }
+.col-8  { grid-column: span 8; }
+.col-9  { grid-column: span 9; }
+.col-10  { grid-column: span 10; }
+.col-11  { grid-column: span 11; }
+.col-12 { grid-column: span 12; }
+
+@media ( width >= 480px ) {
+	.container, .sm-container {
+		max-width: var(--sm-container);
+	}
+
+	:is(.sm-row-1, .sm-row-2, .sm-row-3, .sm-row-4, .sm-row-5, .sm-row-6) > .col { grid-column: span 1; }
+		.sm-row-1 { --columns: 1; }
+		.sm-row-2 { --columns: 2; }
+		.sm-row-3 { --columns: 3; }
+		.sm-row-4 { --columns: 4; }
+		.sm-row-5 { --columns: 5; }
+		.sm-row-6 { --columns: 6; }
+
+	.sm-col-1 { grid-column: span 1; }
+	.sm-col-2 { grid-column: span 2; }
+	.sm-col-3 { grid-column: span 3; }
+	.sm-col-4 { grid-column: span 4; }
+	.sm-col-5 { grid-column: span 5; }
+	.sm-col-6 { grid-column: span 6; }
+	.sm-col-7 { grid-column: span 7; }
+	.sm-col-8 { grid-column: span 8; }
+	.sm-col-9 { grid-column: span 9; }
+	.sm-col-10 { grid-column: span 10; }
+	.sm-col-11 { grid-column: span 11; }
+	.sm-col-12 { grid-column: span 12; }
+}
+
+@media ( width >= 768px ) {
+	.container, .sm-container, .md-container {
+		max-width: var(--md-container);
+	}
+
+	:is(.md-row-1, .md-row-2, .md-row-3, .md-row-4, .md-row-5, .md-row-6) > .col { grid-column: span 1; }
+		.md-row-1 { --columns: 1; }
+		.md-row-2 { --columns: 2; }
+		.md-row-3 { --columns: 3; }
+		.md-row-4 { --columns: 4; }
+		.md-row-5 { --columns: 5; }
+		.md-row-6 { --columns: 6; }
+
+	.md-col-1 { grid-column: span 1; }
+	.md-col-2 { grid-column: span 2; }
+	.md-col-3 { grid-column: span 3; }
+	.md-col-4 { grid-column: span 4; }
+	.md-col-5 { grid-column: span 5; }
+	.md-col-6 { grid-column: span 6; }
+	.md-col-7 { grid-column: span 7; }
+	.md-col-8 { grid-column: span 8; }
+	.md-col-9 { grid-column: span 9; }
+	.md-col-10 { grid-column: span 10; }
+	.md-col-11 { grid-column: span 11; }
+	.md-col-12 { grid-column: span 12; }
+}
+
+@media ( width >= 1024px ) {
+	.container, .sm-container, .md-container, .lg-container {
+		max-width: var(--lg-container);
+	}
+
+	:is(.lg-row-1, .lg-row-2, .lg-row-3, .lg-row-4, .lg-row-5, .lg-row-6) > .col { grid-column: span 1; }
+		.lg-row-1 { --columns: 1; }
+		.lg-row-2 { --columns: 2; }
+		.lg-row-3 { --columns: 3; }
+		.lg-row-4 { --columns: 4; }
+		.lg-row-5 { --columns: 5; }
+		.lg-row-6 { --columns: 6; }
+
+	.lg-col-1 { grid-column: span 1; }
+	.lg-col-2 { grid-column: span 2; }
+	.lg-col-3 { grid-column: span 3; }
+	.lg-col-4 { grid-column: span 4; }
+	.lg-col-5 { grid-column: span 5; }
+	.lg-col-6 { grid-column: span 6; }
+	.lg-col-7 { grid-column: span 7; }
+	.lg-col-8 { grid-column: span 8; }
+	.lg-col-9 { grid-column: span 9; }
+	.lg-col-10 { grid-column: span 10; }
+	.lg-col-11 { grid-column: span 11; }
+	.lg-col-12 { grid-column: span 12; }
+}
+
+@media ( width >= 1280px ) {
+	.container, .sm-container, .md-container, .lg-container, .xl-container {
+		max-width: var(--xl-container);
+	}
+
+	:is(.xl-row-1, .xl-row-2, .xl-row-3, .xl-row-4, .xl-row-5, .xl-row-6) > .col { grid-column: span 1; }
+		.xl-row-1 { --columns: 1; }
+		.xl-row-2 { --columns: 2; }
+		.xl-row-3 { --columns: 3; }
+		.xl-row-4 { --columns: 4; }
+		.xl-row-5 { --columns: 5; }
+		.xl-row-6 { --columns: 6; }
+
+	.xl-col-1 { grid-column: span 1; }
+	.xl-col-2 { grid-column: span 2; }
+	.xl-col-3 { grid-column: span 3; }
+	.xl-col-4 { grid-column: span 4; }
+	.xl-col-5 { grid-column: span 5; }
+	.xl-col-6 { grid-column: span 6; }
+	.xl-col-7 { grid-column: span 7; }
+	.xl-col-8 { grid-column: span 8; }
+	.xl-col-9 { grid-column: span 9; }
+	.xl-col-10 { grid-column: span 10; }
+	.xl-col-11 { grid-column: span 11; }
+	.xl-col-12 { grid-column: span 12; }
+}
+
+@media ( width >= 1600px ) {
+	.container, .sm-container, .md-container, .lg-container, .xl-container, .xxl-container {
+		max-width: var(--xxl-container);
+	}
+
+	:is(.xxl-row-1, .xxl-row-2, .xxl-row-3, .xxl-row-4, .xxl-row-5, .xxl-row-6) > .col { grid-column: span 1; }
+		.xxl-row-1 { --columns: 1; }
+		.xxl-row-2 { --columns: 2; }
+		.xxl-row-3 { --columns: 3; }
+		.xxl-row-4 { --columns: 4; }
+		.xxl-row-5 { --columns: 5; }
+		.xxl-row-6 { --columns: 6; }
+
+	.xxl-col-1 { grid-column: span 1; }
+	.xxl-col-2 { grid-column: span 2; }
+	.xxl-col-3 { grid-column: span 3; }
+	.xxl-col-4 { grid-column: span 4; }
+	.xxl-col-5 { grid-column: span 5; }
+	.xxl-col-6 { grid-column: span 6; }
+	.xxl-col-7 { grid-column: span 7; }
+	.xxl-col-8 { grid-column: span 8; }
+	.xxl-col-9 { grid-column: span 9; }
+	.xxl-col-10 { grid-column: span 10; }
+	.xxl-col-11 { grid-column: span 11; }
+	.xxl-col-12 { grid-column: span 12; }
+}
