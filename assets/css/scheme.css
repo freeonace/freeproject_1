@@ -113,7 +113,7 @@
 		color-mix(in oklch, lightgray 40%, var(--body-bg)),
 		color-mix(in oklch, darkgray 35%, var(--body-bg))
 	);
-	--border-color: light-dark(var(--gray-200), var(--gray-700));
+	--border-color: light-dark(var(--gray-400), var(--gray-600));
 
 	--primary-color: var(--blue-500);
 	--primary-fg: light-dark(var(--blue-600),var(--blue-400));
@@ -231,7 +231,7 @@
 	--reverse-link: var(--reverse-fg);
 
 	--card-bg: var(--body-bg);
-	--gradient: linear-gradient(180deg, color-mix(var(--body-sub) 15%, transparent), color-mix(var(--body-sub) 0%, transparent));
+	--gradient: linear-gradient(180deg, color-mix(in oklch, var(--body-sub) 15%, transparent), transparent);
 
 	--shadow-color: light-dark(
 		color-mix(in srgb, var(--body-bg) 65%, darkgray),
@@ -239,8 +239,8 @@
 	--shadow: 0 4px 12px -3px var(--shadow-color);
 
 	--hover-bg: light-dark(
-		oklch(from var(--body-bg, var(--olivedrab-500)) calc(l * .985) calc(c * .985) calc(h * .985)),
-		oklch(from var(--black, var(--olivedrab-500)) calc(l * 1.5) calc(c * 1.5) calc(h * 1.5))
+		oklch(from var(--body-bg, var(--olivedrab-500)) calc(l - .02) c h),
+		oklch(from var(--black, var(--olivedrab-500)) calc(l + .06) c h)
 	);
 }
 
@@ -253,8 +253,8 @@
 
 @font-face {
 	font-family: 'Global Fonts';
-	src: url('..assets/fonts/Vazirmatn[wght].woff2') format('woff2-variations'),
-		 url('..assets/fonts/Vazirmatn[wght].woff2') format('woff2');
+	src: url('../fonts/VazirmatnVF.woff2') format('woff2-variations'),
+		 url('../fonts/VazirmatnVF.woff2') format('woff2');
 	font-weight: 100 900;
 	font-style: normal;
 	font-display: swap;

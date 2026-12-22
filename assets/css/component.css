@@ -246,7 +246,6 @@
 	cursor: pointer;
 	border: 0;
 	width: 100%;
-	text-transform: ;
 	background-color: transparent;
 	transition: background-color .2s ease-in-out, color .2s ease-in-out;
 
@@ -259,7 +258,7 @@
 	color: var(--navbar-brand, var(--body-fg));
 	background-color: var(--hover-bg);
 }
-.selector-item:focus-visible { outline: 2px solid var(--body-bg); outline-offset: -2px; }
+.selector-item:focus-visible { outline: 2px solid; }
 
 .selector-item.active {
 	background-color: var(--primary, transparent);

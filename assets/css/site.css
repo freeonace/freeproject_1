@@ -1,6 +1,6 @@
 :root, :host {
-	--first: #596B24;
-	--second: #8ADFC0;
+	--first: #176B45;
+	--second: #F2A65A;
 	--primary: light-dark(var(--first), var(--second));
 	--primary-color: var(--primary);
 	--primary-fg: var(--primary);
