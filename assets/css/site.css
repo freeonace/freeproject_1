@@ -1,6 +1,6 @@
 :root, :host {
-	--first: #176B45;
-	--second: #F2A65A;
+	--first: #087A5B;
+	--second: #A9E34B;
 	--primary: light-dark(var(--first), var(--second));
 	--primary-color: var(--primary);
 	--primary-fg: var(--primary);
@@ -25,8 +25,8 @@
 	--primary-link: var(--primary);
 
 	--body-bg: light-dark(
-		color-mix(in oklch, white 92.5%, var(--primary)),
-		color-mix(in oklch, black 85%, var(--primary))
+		color-mix(in oklch, white 97.5%, var(--black-fg)),
+		color-mix(in oklch, black 85%, var(--white-fg))
 	);
 	--navbar-brand: light-dark(
 		color-mix(in oklch, black 75%, var(--primary)),
@@ -40,7 +40,7 @@
 
 	--navbar-primary: light-dark(
 		color-mix(in oklch, white 25%, var(--body-bg)),
-		color-mix(in oklch, var(--primary) 17.5%, black)
+		color-mix(in oklch, darkgray 20%, black)
 	);
 
 	--navbar-secondary: light-dark(
@@ -49,8 +49,8 @@
 	);
 
 	--footer: light-dark(
-		color-mix(in oklch, black 65%, var(--gray-500)),
-		color-mix(in oklch, darkgray 5%, var(--body-bg))
+		color-mix(in oklch, black 65%, var(--gray-600)),
+		color-mix(in oklch, darkgray 2.5%, var(--body-bg))
 	);
 
 	--data-link: light-dark(
@@ -60,7 +60,15 @@
 
 	--card-bg: light-dark(
 		color-mix(in oklch, var(--body-bg) 50%, white),
-		color-mix(in oklch, var(--body-bg) 80%, darkslategray)
+		color-mix(in oklch, var(--body-bg) 95%, var(--primary))
+	);
+}
+
+[data-theme="network"] {
+	--primary: light-dark(#087A5B, #A9E34B);
+	--navbar-brand: light-dark(
+		color-mix(in oklch, black 75%, var(--primary)),
+		color-mix(in oklch, white 90%, var(--primary))
 	);
 }
 
@@ -79,7 +87,7 @@
 
 	--navbar-primary: light-dark(
 		color-mix(in oklch, white 50%, var(--body-bg)),
-		color-mix(in oklch, black 70%, var(--primary))
+		color-mix(in oklch, black 75%, var(--primary))
 	);
 
 	--navbar-secondary: light-dark(
@@ -89,7 +97,7 @@
 
 	--footer: light-dark(
 		color-mix(in oklch, darkgray 30%, black),
-		color-mix(in oklch, gray 20%, var(--body-bg))
+		color-mix(in oklch, gray 15%, var(--body-bg))
 	);
 
 	--data-link: light-dark(
@@ -167,7 +175,7 @@
 }
 
 [data-theme="champions"] {
-	--primary: light-dark(#699BB1, #A9D0DF);
+	--primary: light-dark(#5B8DA3, #A9D0DF);
 
 	--body-bg: light-dark(
 		color-mix(in oklch, white 80%, var(--primary)),
@@ -180,7 +188,7 @@
 	);
 
 	--navbar-primary: light-dark(
-		color-mix(in oklch, lightgray 20%, var(--body-bg)),
+		color-mix(in oklch, lightgray 25%, var(--body-bg)),
 		color-mix(in oklch, var(--primary) 25%, black)
 	);
 

@@ -48,6 +48,10 @@ a,
 	-webkit-tap-highlight-color: transparent;
 }
 
+a, [role="link"] {
+	cursor: pointer;
+}
+
 b, strong {
 	font-weight: var(--fw-bolder);
 }
@@ -70,3 +74,7 @@ h3 { font-size: var(--fs-3); }
 h4 { font-size: var(--fs-4); }
 h5 { font-size: var(--fs-5); }
 h6 { font-size: var(--fs-6); }
+
+[hidden] {
+	display: none !important;
+}

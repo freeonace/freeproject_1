@@ -625,6 +625,10 @@
 }
 
 @media ( width >= 480px ) {
+	.sm-text-start { text-align: left; }
+	.sm-text-center { text-align: center; }
+	.sm-text-end { text-align: right; }
+
 	.sm-flex { display: flex; }
 	.sm-block { display: block; }
 	.sm-inline { display: inline; }
@@ -825,6 +829,10 @@
 }
 
 @media ( width >= 768px ) {
+	.md-text-start { text-align: left; }
+	.md-text-center { text-align: center; }
+	.md-text-end { text-align: right; }
+
 	.md-flex { display: flex; }
 	.md-block { display: block; }
 	.md-inline { display: inline; }
@@ -1025,6 +1033,10 @@
 }
 
 @media ( width >= 1024px ) {
+	.lg-text-start { text-align: left; }
+	.lg-text-center { text-align: center; }
+	.lg-text-end { text-align: right; }
+
 	.lg-flex { display: flex; }
 	.lg-block { display: block; }
 	.lg-inline { display: inline; }
@@ -1225,6 +1237,10 @@
 }
 
 @media ( width >= 1280px ) {
+	.xl-text-start { text-align: left; }
+	.xl-text-center { text-align: center; }
+	.xl-text-end { text-align: right; }
+
 	.xl-flex { display: flex; }
 	.xl-block { display: block; }
 	.xl-inline { display: inline; }
@@ -1425,6 +1441,10 @@
 }
 
 @media ( width >= 1600px ) {
+	.xxl-text-start { text-align: left; }
+	.xxl-text-center { text-align: center; }
+	.xxl-text-end { text-align: right; }
+
 	.xxl-flex { display: flex; }
 	.xxl-block { display: block; }
 	.xxl-inline { display: inline; }

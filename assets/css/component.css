@@ -287,4 +287,73 @@
 	pointer-events: none;
 	user-select: none;
 	color: var(--info-none-fg);
+	align-self: center;
+	justify-self: center;
+}
+
+.page-number {
+	display: flex;
+	list-style-type: "";
+	padding-inline-start: 0;
+
+	.page-link {
+		border: solid var(--border-width) var(--primary);
+		padding: var(--space-1) calc(var(--space-2) * .75);
+		text-decoration: none;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		position: relative;
+		background-color: var(--card-bg);
+	}
+
+	@media (prefers-reduced-motion:no-preference) {
+		.page-link {
+			transition:
+				color var(--duration-150) ease-in-out,
+				background-color var(--duration-150) ease-in-out,
+				border-color var(--duration-150) ease-in-out,
+				box-shadow var(--duration-150) ease-in-out
+		}
+	}
+
+	.page-link:hover {
+		z-index: 2;
+		color: oklch(from var(--primary) calc(l * .9) c h);
+		border-color: oklch(from var(--primary) calc(l * .9) c h);
+    }
+
+    .page-link:focus-visible {
+    	z-index: 3;
+    	outline: 2px solid calc(from var(--primary) calc(l * .85) c h);
+    	outline-offset: 2px;
+    }
+
+	.page-link.active,.active>.page-link {
+		z-index: 3;
+		color: var(--primary);
+		border-color: var(--primary);
+		background-color: var(--card-bg);
+    }
+
+    .page-link.disabled,.disabled>.page-link {
+    	color: var(--secondary-border);
+    	pointer-events: none;
+    	border-color: var(--secondary-border);
+    	background-color: var(--card-bg);
+    }
+
+	.page-item:not(:first-child) .page-link {
+		margin-inline-start: calc(-1 * var(--radius-1));
+	}
+
+	.page-item:first-child .page-link {
+		border-start-start-radius: var(--radius-1);
+		border-end-start-radius: var(--radius-1);
+	}
+
+	.page-item:last-child .page-link {
+		border-start-end-radius: var(--radius-1);
+		border-end-end-radius: var(--radius-1)
+	}
 }

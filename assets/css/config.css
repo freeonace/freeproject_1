@@ -1,5 +1,5 @@
 :root, :host {
-	--font-main: "DM Sans", serif;
+	--font-main: "DM Sans", system-ui;
 	--font-brand: "Readex Pro", serif;
 	--font-primary: "Fustat", serif;
 	--hover-shift: .08;
